@@ -1,0 +1,34 @@
+{
+  "Customers": [
+    {
+      "ID": "1",
+      "Name": "SAP SE",
+      "City": "Walldorf",
+      "Country": "Germany",
+      "Street": "Dietmar-Hopp-Allee 16",
+      "PostCode": "69190",
+      "Email": "info@sap.com",
+      "Phone": "+49 6227 7-47474"
+    },
+    {
+      "ID": "2",
+      "Name": "Microsoft",
+      "City": "Redmond",
+      "Country": "USA",
+      "Street": "One Microsoft Way",
+      "PostCode": "98052",
+      "Email": "info@microsoft.com",
+      "Phone": "+1 425-882-8080"
+    },
+    {
+      "ID": "3",
+      "Name": "Oracle",
+      "City": "Redwood City",
+      "Country": "USA",
+      "Street": "500 Oracle Parkway",
+      "PostCode": "94065",
+      "Email": "info@oracle.com",
+      "Phone": "+1 650-506-7000"
+    }
+  ]
+}

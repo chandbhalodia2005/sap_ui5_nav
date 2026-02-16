@@ -1,0 +1,17 @@
+<mvc:View
+    controllerName="nav.controller.Overview"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <Page title="{i18n>overviewTitle}">
+        <content>
+            <List items="{/Customers}">
+                <StandardListItem
+                    type="Navigation"
+                    title="{Name}"
+                    description="{City}, {Country}"
+                    press="onItemPress"/>
+            </List>
+        </content>
+    </Page>
+</mvc:View>

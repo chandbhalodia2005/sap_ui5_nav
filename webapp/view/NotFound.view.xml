@@ -1,0 +1,27 @@
+<mvc:View
+    controllerName="nav.controller.NotFound"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <Page
+        title="{i18n>notFoundTitle}"
+        showNavButton="true"
+        navButtonPress="onNavBack">
+        
+        <content>
+            <MessagePage
+                title="{i18n>notFoundTitle}"
+                text="{i18n>notFoundText}"
+                description="{i18n>notFoundDetails}"
+                icon="sap-icon://message-error"
+                showNavButton="true"
+                navButtonPress="onNavBack">
+                <customDescription>
+                    <Link
+                        text="{i18n>backToHomePage}"
+                        press="onNavBack"/>
+                </customDescription>
+            </MessagePage>
+        </content>
+    </Page>
+</mvc:View>

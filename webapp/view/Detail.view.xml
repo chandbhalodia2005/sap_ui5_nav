@@ -1,0 +1,42 @@
+<mvc:View
+    controllerName="nav.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+    
+    <Page
+        title="{i18n>detailTitle}"
+        showNavButton="true"
+        navButtonPress="onNavBack">
+        
+        <content>
+            <f:SimpleForm
+                editable="false"
+                layout="ResponsiveGridLayout">
+                
+                <f:content>
+                    <Label text="{i18n>customerName}"/>
+                    <Text text="{Name}"/>
+                    
+                    <Label text="{i18n>street}"/>
+                    <Text text="{Street}"/>
+                    
+                    <Label text="{i18n>postCode}"/>
+                    <Text text="{PostCode}"/>
+                    
+                    <Label text="{i18n>city}"/>
+                    <Text text="{City}"/>
+                    
+                    <Label text="{i18n>country}"/>
+                    <Text text="{Country}"/>
+                    
+                    <Label text="{i18n>email}"/>
+                    <Text text="{Email}"/>
+                    
+                    <Label text="{i18n>phone}"/>
+                    <Text text="{Phone}"/>
+                </f:content>
+            </f:SimpleForm>
+        </content>
+    </Page>
+</mvc:View>
